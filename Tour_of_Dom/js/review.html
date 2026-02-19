@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Review - Module Summary</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        h1 {
+            color: #333;
+        }
+        .section {
+            background: white;
+            padding: 15px;
+            margin: 15px 0;
+            border-left: 4px solid #0066cc;
+            border-radius: 4px;
+        }
+        code {
+            background: #f0f0f0;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+        }
+        .example {
+            background: #f9f9f9;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 4px;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+<body>
+    <h1>DOM Review - Module Summary</h1>
+    
+    <div class="section">
+        <h2>What is the DOM?</h2>
+        <p>The Document Object Model (DOM) is a programming interface for HTML and XML documents. It represents the page structure as a tree of objects that JavaScript can interact with.</p>
+    </div>
+
+    <div class="section">
+        <h2>Selecting Elements</h2>
+        <div class="example">
+            <code>document.getElementById('id')</code> - Select by ID<br>
+            <code>document.querySelector('selector')</code> - Select first match<br>
+            <code>document.querySelectorAll('selector')</code> - Select all matches
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Manipulating Content</h2>
+        <div class="example">
+            <code>element.textContent</code> - Get/set text<br>
+            <code>element.innerHTML</code> - Get/set HTML<br>
+            <code>element.setAttribute()</code> - Set attributes
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Event Handling</h2>
+        <div class="example">
+            <code>element.addEventListener('event', callback)</code> - Listen for events<br>
+            <code>element.onclick = function() {}</code> - Direct event assignment
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Creating & Removing Elements</h2>
+        <div class="example">
+            <code>document.createElement('tag')</code> - Create elements<br>
+            <code>parent.appendChild(child)</code> - Add elements<br>
+            <code>element.remove()</code> - Remove elements
+        </div>
+    </div>
+
+</body>
+</html>
+
+<div class="section">
+    <h2>Styling Elements</h2>
+    <div class="example">
+        <code>element.style.property = 'value'</code> - Inline styles<br>
+        <code>element.classList.add('class')</code> - Add CSS class<br>
+        <code>element.classList.remove('class')</code> - Remove CSS class<br>
+        <code>element.classList.toggle('class')</code> - Toggle CSS class
+    </div>
+</div>
+
+<div class="section">
+    <h2>Traversing the DOM</h2>
+    <div class="example">
+        <code>element.parentElement</code> - Get parent node<br>
+        <code>element.children</code> - Get child nodes<br>
+        <code>element.nextElementSibling</code> - Get next sibling<br>
+        <code>element.previousElementSibling</code> - Get previous sibling
+    </div>
+</div>
+</body>
+</html>
+
+<div class="section">
+    <h2>Styling Elements</h2>
+    <div class="example">
+        <code>element.style.property = 'value'</code> - Inline styles<br>
+        <code>element.classList.add('class')</code> - Add CSS class<br>
+        <code>element.classList.remove('class')</code> - Remove CSS class<br>
+        <code>element.classList.toggle('class')</code> - Toggle CSS class
+    </div>
+</div>
+
+<div class="section">
+    <h2>Traversing the DOM</h2>
+    <div class="example">
+        <code>element.parentElement</code> - Get parent node<br>
+        <code>element.children</code> - Get child nodes<br>
+        <code>element.nextElementSibling</code> - Get next sibling<br>
+        <code>element.previousElementSibling</code> - Get previous sibling
+    </div>
+</div>

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom Class</title>
+    <link rel="stylesheet" href="../style.css">
+    
+    <style>
+        h1 {
+            color: blue;
+        }
+        #food-title {
+            color: red;
+        }
+
+        .food .class1 {
+            font-weight: 900;
+            ;
+        }   
+    </style>
+</head>
+<body>
+    <header>
+        <h1>This is my header no banner</h1>
+    </header>
+    <main>
+        <section class="songs">
+            <h1>Welcome to the DOM Class</h1>
+        <ul>
+            <li><a href="dom-intro.html">DOM Introduction</a></li>
+            <li><a href="dom-manipulation.html">DOM Manipulation</a></li>
+            <li id="GG"><a href="dom-events.html">DOM Events</a></li>
+            <li><a href="dom-attributes.html">DOM Attributes</a></li>
+        </ul>
+        </section>
+        <section class="food">
+            <h1 id="food-title">Another Section</h1>
+            <ul>
+                <li class="1"><a href="dom-traversal.html">DOM Traversal</a></li>
+                <li class="1"><a href="dom-styles.html">DOM Styles</a></li>
+                <li class="1"><a href="dom-forms.html">DOM Forms</a></li>
+                <li class="1"><a href="dom-media.html">DOM Media</a></li>
+                <li class="1"><a href="dom-animations.html">DOM Animations</a></li>
+            </ul>
+        </section>
+    </main>
+    <script>
+        // console.log("Welcome to the DOM Class!");
+        // console.log('Document object Model');
+        // document.getElementsBYTagName
+
+        const liCollection = document.getElementsByTagName('li');
+        console.log(liCollection);
+        for( const li of liCollection) {
+            console.log(li.innerText);
+        }
+
+        // all h1 tags
+        const foodTitleH1 = document.getElementsByTagName('h1');
+        console.log(foodTitleH1.innerText);
+
+        // get by Id
+        const foodTitle = document.getElementById('food-title');
+        console.log(foodTitle.innerText); 
+        foodTitle.innerText = "Food is life our of energy";
+        const gg = document.getElementById('GG');
+        gg.innerText = "Gorillaz";
+
+        // get by class name
+
+        const class1 = document.getElementsByClassName('1');
+        console.log(class1);
+        for (const element of class1) {
+            console.log(element.innerText);
+        }
+    </script>
+    <script src="js/hello.js"></script>
+    <script src="./js/append.js"></script>
+    <!-- <section>
+        <h2>Dynamic DOM Manipulation</h2>
+        <div id="demo">
+            <p class="info">Click the button to modify this content</p>
+            <button id="styleBtn">Change Style</button>
+            <button id="attrBtn">Get/Set Attribute</button>
+            <button id="contentBtn">Change Content</button>
+        </div>
+
+        <script>
+            const demo = document.getElementById('demo');
+            
+            // Dynamic style
+            document.getElementById('styleBtn').addEventListener('click', function() {
+                demo.style.backgroundColor = '#f0f0f0';
+                demo.style.padding = '20px';
+                demo.style.borderRadius = '5px';
+            });
+            
+            // getAttribute and setAttribute
+            document.getElementById('attrBtn').addEventListener('click', function() {
+                const title = demo.getAttribute('title') || 'No title';
+                console.log('Current title:', title);
+                demo.setAttribute('title', 'This is a demo section');
+                demo.setAttribute('data-info', 'Dynamic manipulation example');
+            });
+            
+            // innerText vs innerHTML
+            document.getElementById('contentBtn').addEventListener('click', function() {
+                demo.innerHTML = '<p class="info" style="color: blue;">Content changed with <strong>HTML</strong></p>';
+            });
+        </script> --> 
+        <!-- <section>
+            <h2>Add and Remove CSS Classes</h2>
+            <div id="demo">
+                <p class="info">Click the buttons to add or remove CSS classes</p>
+                <button id="addBtn">Add Class</button>
+                <button id="removeBtn">Remove Class</button>
+                <button id="toggleBtn">Toggle Class</button>
+            </div>
+
+            <style>
+                .highlight {
+                    background-color: yellow;
+                    padding: 10px;
+                    border: 2px solid orange;
+                }
+                .active {
+                    color: green;
+                    font-weight: bold;
+                }
+            </style>
+
+            <script>
+                const demo = document.getElementById('demo');
+
+                document.getElementById('addBtn').addEventListener('click', function() {
+                    demo.classList.add('highlight', 'active');
+                });
+
+                document.getElementById('removeBtn').addEventListener('click', function() {
+                    demo.classList.remove('highlight', 'active');
+                });
+
+                document.getElementById('toggleBtn').addEventListener('click', function() {
+                    demo.classList.toggle('highlight');
+                });
+            </script>
+        </section> -->
+    <!-- </section>
+    <section>
+        <h2>NodeList, HTMLCollection, and DOM Traversal</h2>
+        <div id="demo">
+            <p>Parent node example</p>
+            <ul id="list">
+                <li>Item 1</li>
+                <li>Item 2</li>
+                <li>Item 3</li>
+            </ul>
+        </div>
+        <button id="traverseBtn">Explore DOM</button>
+        <button id="createBtn">Create Element</button>
+
+        <script>
+            // HTMLCollection vs NodeList
+            const liCollection = document.getElementsByTagName('li'); // HTMLCollection
+            const liNodeList = document.querySelectorAll('li'); // NodeList
+
+            console.log('HTMLCollection:', liCollection);
+            console.log('NodeList:', liNodeList);
+
+            // parentNode
+            const list = document.getElementById('list');
+            console.log('Parent of list:', list.parentNode);
+
+            // childNodes (includes text nodes)
+            console.log('Child nodes of list:', list.childNodes);
+
+            // createElement
+            document.getElementById('createBtn').addEventListener('click', function() {
+                const newItem = document.createElement('li');
+                newItem.innerText = 'New Item';
+                list.appendChild(newItem);
+            });
+
+            document.getElementById('traverseBtn').addEventListener('click', function() {
+                const demo = document.getElementById('demo');
+                console.log('Demo children:', demo.children);
+                console.log('First child node:', demo.childNodes[0]);
+                console.log('Parent element:', demo.parentNode);
+            });
+        </script>
+    </section> -->
+</body>
+</html>

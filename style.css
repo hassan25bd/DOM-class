@@ -1,0 +1,12 @@
+li {
+    color: red;
+}
+
+li a {
+    text-decoration: none;
+    color: green;
+}
+
+li a:hover {
+    color: orange;
+}
